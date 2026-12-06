@@ -1,0 +1,1 @@
+My codebase gives off haunted-library-run-by-raccoons energy: everything is labelled, nothing is findable, and something in the dark keeps deprecating my functions.
